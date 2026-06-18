@@ -1,0 +1,5 @@
+console.log("My name is Chiamaka Okoye")
+console.log("I am a UI designer")
+console.log("I am learning software engineering")
+console.log("I will be a full stack developer")
+console.log("In 28 weeks I will be job ready!")
